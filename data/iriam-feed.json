@@ -4,55 +4,47 @@
     "news": "https://iriam.com/news",
     "x": "https://x.com/iriam_event"
   },
-  "generated": "2026-09-03T11:00:10.049Z",
-  "targetMonth": "2026-10",
+  "generated": "2026-10-31T06:12:39.134Z",
+  "targetMonth": "2026-11",
   "note": "本データは IRIAM 公式ページ（info.iriam.com / iriam.com）と公式X（@iriam_event）から自動取得した案内です。日付は告知の投稿日、開催日はタイトルからの推定です。",
   "events": [
     {
-      "title": "IRIAM ダジャレの日",
+      "title": "IRIAMリアルイベント「ミライトパーティ 2027」ステージ出演コミュニティ大募集！",
       "category": "キャンペーン情報",
-      "postedDate": "2026-08-26",
+      "postedDate": "2026-10-16",
       "eventDateText": null,
-      "url": "https://info.iriam.com/3c8afbee5fdb800d8f79e7c3ca9a4dda"
+      "url": "https://info.iriam.com/3e5afbee5fdb80d1b928daca212dba3c"
     },
     {
-      "title": "#IRIAMいい波 2026 フォトギャラリー",
+      "title": "IRIAM Halloween 2026",
       "category": "キャンペーン情報",
-      "postedDate": "2026-08-19",
+      "postedDate": "2026-10-14",
       "eventDateText": null,
-      "url": "https://info.iriam.com/3b3afbee5fdb80b196fddef5a5c9c86d"
+      "url": "https://info.iriam.com/3f9afbee5fdb80919808d68bb6147fff"
     },
     {
-      "title": "IRIAM Summer 2026",
-      "category": "キャンペーン情報",
-      "postedDate": "2026-08-04",
+      "title": "IRIAM8周年祭",
+      "category": "キャンペーン情報イベント情報",
+      "postedDate": "2026-09-24",
       "eventDateText": null,
-      "url": "https://info.iriam.com/3b2afbee5fdb808ebfbce3fb8d841ee8"
+      "url": "https://info.iriam.com/8th-anniversary"
     },
     {
-      "title": "8/11から！IRIAM×家庭科のドラゴン コラボ記念「調理実習コンテスト」開催！",
+      "title": "ミライトパーティ2027 「縁日ブース」出展コミュニティ大募集",
       "category": "キャンペーン情報",
-      "postedDate": "2026-08-03",
-      "eventDateText": "8/11から",
-      "url": "https://info.iriam.com/3b1afbee5fdb80d19c40d7450480927e"
+      "postedDate": "2026-09-18",
+      "eventDateText": null,
+      "url": "https://info.iriam.com/3dfafbee5fdb8092ab2bf684e258e675"
+    },
+    {
+      "title": "『IRIAM甲子園 2026 決勝大会』開催レポート",
+      "category": "イベント情報",
+      "postedDate": "2026-09-17",
+      "eventDateText": null,
+      "url": "https://info.iriam.com/3deafbee5fdb805a9a32e0f74e9c17fb"
     }
   ],
-  "ranking": [
-    {
-      "title": "10月度 マンスリーランキングイベント（配信者ランク別）",
-      "category": "ランキングイベント",
-      "postedDate": "2026-08-28",
-      "eventDateText": "10/1〜10/31",
-      "url": "https://info.iriam.com/6ddceb3cc87f48feae92c642359c0c9a"
-    },
-    {
-      "title": "スコアチャレンジ 2026 Autumn",
-      "category": "スコアイベント",
-      "postedDate": "2026-08-20",
-      "eventDateText": "10/10〜10/20",
-      "url": "https://info.iriam.com/6ddceb3cc87f48feae92c642359c0c9a"
-    }
-  ],
+  "ranking": [],
   "xEvents": [
     {
       "title": "【開催決定】秋のガチ恋距離チャレンジ 10/5スタート！エントリー受付は10/1から",
@@ -69,5 +61,8 @@
       "url": "https://x.com/iriam_event"
     }
   ],
-  "news": []
+  "news": [],
+  "partialErrors": [
+    "x: Unexpected end of JSON input"
+  ]
 }

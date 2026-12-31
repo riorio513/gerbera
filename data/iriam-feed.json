@@ -4,30 +4,44 @@
     "news": "https://iriam.com/news",
     "x": "https://x.com/iriam_event"
   },
-  "generated": "2026-11-30T08:55:49.806Z",
-  "targetMonth": "2026-12",
+  "generated": "2026-12-31T07:12:06.828Z",
+  "targetMonth": "2027-01",
   "note": "本データは IRIAM 公式ページ（info.iriam.com / iriam.com）と公式X（@iriam_event）から自動取得した案内です。日付は告知の投稿日、開催日はタイトルからの推定です。",
   "events": [
+    {
+      "title": "【募集】もし、しらすに手足が生えたら？",
+      "category": "キャンペーン情報",
+      "postedDate": "2026-12-25",
+      "eventDateText": null,
+      "url": "https://info.iriam.com/441afbee5fdb80d4b478fe497101c66d"
+    },
+    {
+      "title": "イリアミステリー「消えたサンタと聖なる鐘事件」",
+      "category": "キャンペーン情報",
+      "postedDate": "2026-12-21",
+      "eventDateText": null,
+      "url": "https://info.iriam.com/43dafbee5fdb80caa824de41194b7811"
+    },
+    {
+      "title": "IRIAM Christmas 2026",
+      "category": "キャンペーン情報",
+      "postedDate": "2026-12-11",
+      "eventDateText": null,
+      "url": "https://info.iriam.com/433afbee5fdb809298dbf091a338093f"
+    },
+    {
+      "title": "12/23開催！『イリアミステリー』なりきりライバーさん募集",
+      "category": "キャンペーン情報",
+      "postedDate": "2026-12-10",
+      "eventDateText": "12/23",
+      "url": "https://info.iriam.com/432afbee5fdb8033a863c5d440a92eb1"
+    },
     {
       "title": "【急募】IRIAMの新しいロゴ",
       "category": "キャンペーン情報",
       "postedDate": "2026-11-18",
       "eventDateText": null,
       "url": "https://info.iriam.com/41cafbee5fdb8034a929f9479aa96610"
-    },
-    {
-      "title": "IRIAMリアルイベント「ミライトパーティ 2027」ステージ出演コミュニティ大募集！",
-      "category": "キャンペーン情報",
-      "postedDate": "2026-10-16",
-      "eventDateText": null,
-      "url": "https://info.iriam.com/3e5afbee5fdb80d1b928daca212dba3c"
-    },
-    {
-      "title": "IRIAM Halloween 2026",
-      "category": "キャンペーン情報",
-      "postedDate": "2026-10-14",
-      "eventDateText": null,
-      "url": "https://info.iriam.com/3f9afbee5fdb80919808d68bb6147fff"
     }
   ],
   "ranking": [],
@@ -47,7 +61,18 @@
       "url": "https://x.com/iriam_event"
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "title": "【重要なお知らせ】モデル関連データなどの不正取得に関するお詫びとご報告",
+      "date": "2026-12-29",
+      "url": "https://iriam.com/news/notice-20261229"
+    },
+    {
+      "title": "[Important Announcement] Apology and Report Regarding Improper Third-Party Acquisition of Model-Related Data and Other Information",
+      "date": "2026-12-29",
+      "url": "https://iriam.com/news/notice-20261229-en"
+    }
+  ],
   "partialErrors": [
     "x: Unexpected end of JSON input"
   ]
